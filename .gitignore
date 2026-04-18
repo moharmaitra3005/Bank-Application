@@ -1,0 +1,28 @@
+# Maven Build
+target/
+
+# Maven Wrapper (exclude if not needed)
+mvnw
+mvnw.cmd
+
+# Logs
+*.log
+
+# IDE - Eclipse
+.project
+.classpath
+.settings/
+
+
+# IDE - IntelliJ (just in case)
+.idea/
+*.iml
+
+# OS Files
+.DS_Store
+
+# Local Configuration (VERY IMPORTANT)
+application-local.properties
+
+# Optional Docs
+HELP.md
